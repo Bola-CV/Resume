@@ -18,10 +18,14 @@ li{background:var(--card);border:1px solid var(--line);padding:12px 14px}
 li span{display:block;color:var(--muted);font-size:.95rem}
 a{color:var(--accent)}
 .cv{display:block;text-align:center;margin:20px 0 8px;padding:18px;border-radius:8px;background:var(--accent);color:var(--bg);font-size:1.3rem;font-weight:600;text-decoration:none}
-</style></head><body><main>
+</style><link rel="stylesheet" href="site.css"></head><body><main>
 <h1>Bola Bahaa Boshra Behnam</h1>
 <p class="role">Physiotherapist in Hurghada, Red Sea</p>
-<p><a href="tel:01284725389">01284725389</a> · <a href="mailto:Bolabahaaboshra@yahoo.com">Bolabahaaboshra@yahoo.com</a><br>El Kawthar, Hurghada, Red Sea</p>
+<div class="contacts">
+<a href="tel:01284725389"><b>📞</b><div><small>Call me</small>0128 472 5389</div></a>
+<a href="mailto:Bolabahaaboshra@yahoo.com"><b>✉️</b><div><small>Email me</small>Bolabahaaboshra@yahoo.com</div></a>
+</div>
+<p>📍 El Kawthar, Hurghada, Red Sea</p>
 <a class="cv" href="Bola-Behnam-CV.pdf" download>⬇ Download my CV (PDF)</a>
 <a class="btn" href="https://wa.me/201284725389">WhatsApp</a>
 <a class="btn" href="courses/">View certificates</a>
@@ -42,9 +46,4 @@ a{color:var(--accent)}
 <h2>Certificates</h2>
 <ul id="certs"><li><a href="courses/">See all certificates</a></li></ul>
 <p><a class="cv" href="Bola-Behnam-CV.pdf" download>⬇ Download my CV (PDF)</a></p>
-</main><script>
-fetch('courses/courses.json?'+Date.now()).then(r=>r.json()).then(d=>{
-const u=document.getElementById('certs');u.textContent='';
-for(const c of d.courses){const l=document.createElement('li'),a=document.createElement('a'),t=document.createElement('span');a.href='courses/';a.textContent=c.title;t.textContent=[c.provider,c.date].filter(Boolean).join(', ');l.append(a,t);u.append(l)}
-}).catch(()=>{});
-</script></body></html>
+</main><script src="site.js"></script></body></html>
