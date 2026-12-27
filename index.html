@@ -16,25 +16,35 @@ h2{margin:48px 0 12px;border-bottom:3px solid var(--accent);padding-bottom:6px;f
 ul{list-style:none;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 li{background:var(--card);border:1px solid var(--line);padding:12px 14px}
 li span{display:block;color:var(--muted);font-size:.95rem}
+a{color:var(--accent)}
+.cv{display:block;text-align:center;margin:20px 0 8px;padding:18px;border-radius:8px;background:var(--accent);color:var(--bg);font-size:1.3rem;font-weight:600;text-decoration:none}
 </style></head><body><main>
 <h1>Bola Bahaa Boshra Behnam</h1>
 <p class="role">Physiotherapist in Hurghada, Red Sea</p>
-<a class="btn main" href="https://wa.me/201284725389">Contact me on WhatsApp</a>
-<a class="btn" href="Bola-Behnam-CV.pdf" download>Download CV</a>
-<a class="btn" href="https://mmapsycho.github.io/Certificates/">View certificates</a>
-<a class="btn" href="https://mmapsycho.github.io/Syndicate-ID/">Syndicate ID</a>
-<a class="btn" href="https://mmapsycho.github.io/Military-/">Military service</a>
+<p><a href="tel:01284725389">01284725389</a> · <a href="mailto:Bolabahaaboshra@yahoo.com">Bolabahaaboshra@yahoo.com</a><br>El Kawthar, Hurghada, Red Sea</p>
+<a class="cv" href="Bola-Behnam-CV.pdf" download>⬇ Download my CV (PDF)</a>
+<a class="btn" href="https://wa.me/201284725389">WhatsApp</a>
+<a class="btn" href="courses/">View certificates</a>
+<a class="btn" href="id/">Syndicate ID</a>
+<a class="btn" href="military/">Military service</a>
 <h2>Professional summary</h2>
-<p>Physiotherapist with hands-on experience in clinical rehabilitation, sports physiotherapy and patient care, including medical support for the National Kickboxing Team.</p>
+<p>Dedicated and versatile Physiotherapist with a Bachelor’s degree in Physiotherapy from the Egyptian Chinese University and hands-on experience across clinical rehabilitation, sports physiotherapy, and patient care. Experienced in managing musculoskeletal and post-operative rehabilitation, ACL recovery, scoliosis management, and lymphatic drainage. Served as a Physiotherapist and Paramedic with the National Kickboxing Team, providing medical support to athletes and managing sports-related injuries. Skilled in applying evidence-based rehabilitation techniques, including Mulligan Concept, OMTA, cupping therapy, and spinal rehabilitation. Committed to delivering individualized treatment plans, improving functional mobility, and helping patients achieve optimal recovery and performance.</p>
 <h2>Clinical skills</h2>
 <ul><li>Musculoskeletal rehabilitation</li><li>Post-operative and ACL rehabilitation</li><li>Mulligan Concept and OMTA</li><li>Scoliosis and spinal rehabilitation</li><li>Lymphatic drainage</li><li>Cupping therapy</li></ul>
 <h2>Experience</h2>
-<ul><li>Ravida Clinic<span>Physiotherapist, current</span></li><li>Gold’s Gym Hurghada<span>Physiotherapist, 09/2024 to 01/2026</span></li><li>National Kickboxing Team<span>Medical team, 08/2024 to 08/2025</span></li></ul>
+<ul><li>Ravida Clinic<span>Physiotherapist, current</span></li><li>Gold’s Gym Hurghada<span>Physiotherapist, 09/2024 to 01/2026</span></li><li>National Kickboxing Team<span>Physiotherapist and Paramedic, medical team, 08/2024 to 08/2025</span></li></ul>
 <h2>Training</h2>
 <ul><li>Military Hospital, Hurghada<span>Internship, 11/2024 to 09/2025</span></li><li>Therapy Center, Hurghada<span>Dr. Ahmed Hefny, 11/2024 to 12/2024</span></li><li>Gold’s Gym Hurghada<span>Dr. Mohamed Bagoury, 08/2024 to 09/2024</span></li></ul>
 <h2>Volunteering</h2>
 <p>Red Crescent Society, 2022 to 2023.</p>
 <h2>Education and languages</h2>
 <p>Bachelor’s degree in Physiotherapy, Egyptian Chinese University, 2019 to 2024.<br>Arabic (native) and English (fluent).</p>
-<p><a class="btn" href="mailto:Bolabahaaboshra@yahoo.com">Email me</a></p>
-</main></body></html>
+<h2>Certificates</h2>
+<ul id="certs"><li><a href="courses/">See all certificates</a></li></ul>
+<p><a class="cv" href="Bola-Behnam-CV.pdf" download>⬇ Download my CV (PDF)</a></p>
+</main><script>
+fetch('courses/courses.json?'+Date.now()).then(r=>r.json()).then(d=>{
+const u=document.getElementById('certs');u.textContent='';
+for(const c of d.courses){const l=document.createElement('li'),a=document.createElement('a'),t=document.createElement('span');a.href='courses/';a.textContent=c.title;t.textContent=[c.provider,c.date].filter(Boolean).join(', ');l.append(a,t);u.append(l)}
+}).catch(()=>{});
+</script></body></html>
