@@ -1,7 +1,7 @@
 :root{--bg:#f4f6f9;--ink:#101c2e;--muted:#4d5b70;--card:#fff;--frame:#fff;--line:#d5dce6;--accent:#1c5598;--deep:#0f2747;--coral:#8fc1ff}
 @media(prefers-color-scheme:dark){:root{--bg:#0a111d;--ink:#e9eef6;--muted:#a3b1c6;--card:#121c2d;--frame:#121c2d;--line:#27364e;--accent:#8fc1ff;--deep:#132c4f}}
-body{font-family:"IBM Plex Sans",system-ui,sans-serif;overflow-x:hidden}
-h1,h2,h3{font-family:"Archivo",system-ui,sans-serif;letter-spacing:-.02em}
+body{font-family:"Manrope",system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Manrope",system-ui,sans-serif;letter-spacing:-.02em}
 main{max-width:780px;padding-top:20px}
 .hero{position:relative;overflow:hidden;background:var(--deep);color:#fff;border-radius:8px;padding:36px 24px 28px}
 .hero>*{position:relative}
@@ -25,3 +25,20 @@ figure{border-radius:6px;border:0;overflow:hidden}
 a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
 .contacts a{font-size:.9rem;gap:10px;padding:12px}.contacts b{font-size:1.25rem}
 .nav a,.contacts a,.course,.rows button.course,dialog,dialog button{border-radius:6px}.contacts b{display:none}.nav a[aria-current],.nav a.home{color:var(--card)}
+h1,h2,h3{font-weight:800}
+.hero{padding:26px 20px 14px}
+.hero h1{font-size:clamp(1.9rem,7.5vw,3.2rem);margin:0;max-width:none;line-height:1.1}
+.hero .role{margin:6px 0 0;font-size:1.05rem}
+.hero .contacts{margin:14px 0 0;gap:8px}
+.contacts b{display:block;font-size:1.2rem}
+.contacts a{padding:8px 12px}
+.where{font-size:.95rem;margin:10px 0 0}
+.hero+h2{margin-top:24px}
+.actions .cv{display:block;margin:8px 0;padding:14px;font-size:1.1rem}
+.actions .btn{border-radius:6px}
+html{scroll-behavior:smooth}
+.cvrow,.links{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.hero .cvrow .cv{margin:0;padding:12px 6px;font-size:.95rem;display:flex;align-items:center;justify-content:center;text-align:center;border:2px solid #fff}
+.hero .cvrow .cv+.cv{background:transparent;color:#fff}
+.hero .links .btn{margin:0;text-align:center;padding:8px 4px;font-size:.9rem}
+.cvrow{grid-template-columns:1fr}.hero .cvrow .cv+.cv,.hero .cvrow .cv{background:#fff;color:#0f2747}
