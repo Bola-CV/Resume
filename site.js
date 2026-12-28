@@ -2,7 +2,7 @@
 const root=new URL('.',document.currentScript.src).pathname;
 const el=(t,txt,cls)=>{const e=document.createElement(t);if(txt)e.textContent=txt;if(cls)e.className=cls;return e};
 const nav=document.getElementById('nav');
-if(nav)for(const [t,h,c] of [['🏠 Home','','home'],['Certificates','courses/'],['Syndicate ID','id/'],['Military service','military/'],['WhatsApp','https://wa.me/201284725389'],['Email','mailto:Bolabahaaboshra@yahoo.com']]){
+if(nav)for(const [t,h,c] of [['Home','','home'],['Certificates','courses/'],['Syndicate ID','id/'],['Military service','military/'],['WhatsApp','https://wa.me/201284725389'],['Email','mailto:Bolabahaaboshra@yahoo.com']]){
  const a=el('a',t,c);a.href=h.includes(':')?h:root+h;if(h&&location.pathname===root+h)a.setAttribute('aria-current','page');nav.append(a)}
 const list=document.getElementById('certs');
 if(!list)return;
